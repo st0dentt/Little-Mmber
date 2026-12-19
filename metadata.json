@@ -1,0 +1,6 @@
+{
+  "name": "Little Ember",
+  "description": "An emotional one-tap atmospheric journey through twelve shifting weathers, crafted with dynamic difficulty, heartfelt quotes, and evolving procedural soundscapes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
